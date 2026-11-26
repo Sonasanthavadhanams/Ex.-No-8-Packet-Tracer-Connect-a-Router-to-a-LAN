@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+# Date: 26.11.2026
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -112,9 +112,34 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+
+<img width="853" height="446" alt="image" src="https://github.com/user-attachments/assets/7331c900-46f0-45e2-8247-f33d839fe6c5" />
+
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/7c9f1eff-0078-486f-83ad-9b16b2fcf832" />
+
 •	show ip route on R1 and R2<br>
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/00a1a02f-a997-4251-8d40-676e268dc01f" />
+
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b05fd6f3-37b1-4f78-8f3c-5c8b3ef2af5f" />
+
+
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/82f58e2b-09de-44cd-bf06-a81cda143071" />
+
+<img width="1920" height="1200" alt="Screenshot (393)" src="https://github.com/user-attachments/assets/e4e17256-fa03-4af4-95ff-fee1d7d0e52c" />
+
+
 •	Interface up messages after no shutdown on each link <br>
+
+<img width="872" height="110" alt="image" src="https://github.com/user-attachments/assets/c6c92f3f-ef76-4de0-a4a4-b9022048462a" />
+
+
+<img width="812" height="103" alt="image" src="https://github.com/user-attachments/assets/34e19c7a-13bb-47ef-ad63-f988ca9f0bc4" />
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
